@@ -347,3 +347,166 @@ code { padding: 2px 4px; background: color-mix(in srgb, var(--ink) 7%, transpare
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation-duration: .01ms !important; }
 }
+
+/* A warmer, higher-contrast visual system with roomier project cards. */
+:root {
+  --paper: #f7f5ef;
+  --paper-deep: #ebece3;
+  --ink: #172a27;
+  --primary: #245c4b;
+  --accent: #d7f36a;
+  --secondary: #df896c;
+  --project-one: #dce9df;
+  --project-two: #f1e4d7;
+  --project-three: #e2e4f0;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 88% 8%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 28rem),
+    var(--paper);
+}
+
+.site-header { border-color: color-mix(in srgb, var(--ink) 13%, transparent); }
+.main-nav {
+  border-color: color-mix(in srgb, white 75%, transparent);
+  background: color-mix(in srgb, var(--paper) 82%, transparent);
+}
+.header-cta { border-radius: 999px; }
+.hero { min-height: 690px; }
+.hero h1 > span:first-of-type { color: var(--primary); }
+.button-dark { border-radius: 999px; }
+.profile-portrait {
+  border-radius: 7px;
+  box-shadow: 0 20px 46px color-mix(in srgb, var(--ink) 16%, transparent);
+}
+.art-window {
+  border: 1px solid color-mix(in srgb, white 16%, transparent);
+  border-radius: 12px;
+  box-shadow: 0 34px 75px color-mix(in srgb, var(--ink) 23%, transparent);
+}
+.art-sticker { box-shadow: 0 12px 28px color-mix(in srgb, var(--ink) 14%, transparent); }
+
+.work-section { background: var(--paper-deep); }
+.section-heading h2 span,
+.about-content h2 span { color: color-mix(in srgb, var(--primary) 62%, var(--paper)); }
+.filter-button { border-radius: 999px; }
+.filter-button:hover,
+.filter-button.is-active {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: white;
+}
+.project-grid { gap: 22px; }
+.project-card {
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);
+  border-radius: 14px;
+  background: #fffefa;
+  box-shadow: 0 8px 26px color-mix(in srgb, var(--ink) 6%, transparent);
+}
+.project-card:hover {
+  box-shadow: 0 20px 42px color-mix(in srgb, var(--ink) 14%, transparent);
+}
+.project-visual {
+  height: 176px;
+  isolation: isolate;
+}
+.project-visual::before {
+  position: absolute;
+  z-index: -1;
+  width: 220px;
+  height: 220px;
+  border: 1px solid color-mix(in srgb, var(--ink) 12%, transparent);
+  border-radius: 50%;
+  content: "";
+}
+.project-visual::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-image: radial-gradient(color-mix(in srgb, var(--ink) 18%, transparent) .8px, transparent .8px);
+  background-position: 8px 8px;
+  background-size: 16px 16px;
+  content: "";
+  opacity: .35;
+}
+.project-card:nth-child(3n+1) .project-visual { background: linear-gradient(140deg, #dce9df, #c8ded0); }
+.project-card:nth-child(3n+2) .project-visual { background: linear-gradient(140deg, #f1e4d7, #ead4c3); }
+.project-card:nth-child(3n) .project-visual { background: linear-gradient(140deg, #e2e4f0, #d3d8ea); }
+.project-art {
+  width: 132px;
+  height: 108px;
+  border: 1px solid color-mix(in srgb, var(--ink) 14%, transparent);
+  border-radius: 18px;
+  background: color-mix(in srgb, white 72%, transparent);
+  box-shadow: 0 12px 30px color-mix(in srgb, var(--ink) 10%, transparent);
+  backdrop-filter: blur(8px);
+}
+.project-card:nth-child(3n+2) .project-art { border-radius: 50%; }
+.project-card:nth-child(3n) .project-art { width: 146px; height: 94px; }
+.project-art-symbol { font-size: 54px; }
+.project-card:nth-child(3n) .project-art-symbol { color: var(--primary); }
+.project-status {
+  border: 1px solid color-mix(in srgb, var(--ink) 7%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, white 86%, transparent);
+}
+.project-info { min-height: 164px; padding: 18px 19px 16px; }
+.project-category { font-size: 9px; }
+.project-title { font-size: 21px; }
+.project-description { min-height: 42px; font-size: 12px; }
+.project-tags span { border-radius: 999px; }
+.project-link {
+  display: inline-flex;
+  min-width: 34px;
+  min-height: 32px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid color-mix(in srgb, var(--primary) 22%, transparent);
+  border-radius: 50%;
+  transition: color .2s, background .2s, transform .2s;
+}
+.project-link:hover {
+  transform: translateY(-2px);
+  background: var(--primary);
+  color: white;
+}
+.carousel-button { border-radius: 999px; }
+.carousel-button span { color: var(--accent-dark); }
+
+.about-stamp { border-color: color-mix(in srgb, var(--primary) 45%, transparent); }
+.connect-section { background: var(--ink); color: var(--paper); }
+.connect-inner .eyebrow { color: color-mix(in srgb, var(--paper) 68%, var(--ink)); }
+.connect-inner h2 span { color: var(--accent); }
+.connect-right > p:first-child { color: color-mix(in srgb, var(--paper) 78%, var(--ink)); }
+.social-link {
+  border-color: color-mix(in srgb, var(--paper) 32%, transparent);
+  border-radius: 999px;
+}
+.social-link:hover { border-color: var(--accent); background: var(--accent); color: var(--ink); }
+.connect-doodle { color: color-mix(in srgb, var(--accent) 19%, transparent); }
+.site-footer { border-top: 1px solid color-mix(in srgb, var(--ink) 12%, transparent); }
+
+@media (max-width: 850px) {
+  .hero { min-height: auto; }
+  .project-grid { gap: 16px; }
+}
+
+@media (max-width: 600px) {
+  .hero { padding-top: 58px; }
+  .section-heading { align-items: flex-start; flex-direction: column; gap: 14px; }
+  .section-heading h2 { font-size: clamp(48px, 12vw, 58px); }
+  .section-aside { margin: 0; text-align: left; }
+  .project-grid { grid-auto-columns: min(88%, 360px); gap: 12px; }
+  .project-visual { height: 148px; }
+  .project-art { width: 116px; height: 94px; }
+  .project-card:nth-child(3n) .project-art { width: 128px; height: 84px; }
+  .project-art-symbol { font-size: 48px; }
+  .project-info { min-height: 150px; padding: 15px 15px 13px; }
+  .project-category { font-size: 8px; }
+  .project-title { font-size: 19px; }
+  .project-description { min-height: 38px; font-size: 11px; }
+  .project-tags { display: flex; }
+  .project-link { min-width: 30px; min-height: 30px; }
+}

@@ -350,15 +350,15 @@ code { padding: 2px 4px; background: color-mix(in srgb, var(--ink) 7%, transpare
 
 /* A warmer, higher-contrast visual system with roomier project cards. */
 :root {
-  --paper: #f7f5ef;
-  --paper-deep: #ebece3;
-  --ink: #172a27;
-  --primary: #245c4b;
-  --accent: #d7f36a;
-  --secondary: #df896c;
-  --project-one: #dce9df;
-  --project-two: #f1e4d7;
-  --project-three: #e2e4f0;
+  --paper: #ffffff;
+  --paper-deep: #f1f3ef;
+  --ink: #264653;
+  --primary: #264653;
+  --accent: #e9c46a;
+  --secondary: #2a9d8f;
+  --project-one: #dcebe5;
+  --project-two: #f7ebcf;
+  --project-three: #dce8e8;
 }
 
 body {
@@ -431,9 +431,9 @@ body {
   content: "";
   opacity: .35;
 }
-.project-card:nth-child(3n+1) .project-visual { background: linear-gradient(140deg, #dce9df, #c8ded0); }
-.project-card:nth-child(3n+2) .project-visual { background: linear-gradient(140deg, #f1e4d7, #ead4c3); }
-.project-card:nth-child(3n) .project-visual { background: linear-gradient(140deg, #e2e4f0, #d3d8ea); }
+.project-card:nth-child(3n+1) .project-visual { background: linear-gradient(140deg, #dcebe5, #bfddd2); }
+.project-card:nth-child(3n+2) .project-visual { background: linear-gradient(140deg, #f7ebcf, #eddaa5); }
+.project-card:nth-child(3n) .project-visual { background: linear-gradient(140deg, #dce8e8, #bfd8d4); }
 .project-art {
   width: 132px;
   height: 108px;
